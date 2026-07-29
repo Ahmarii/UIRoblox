@@ -1,0 +1,13 @@
+{
+  "name": "uiroblox",
+  "version": "1.0.0",
+  "description": "UIRoblox developer tooling",
+  "private": true,
+  "scripts": {
+    "build:rojo": "node tools/genProject.js",
+    "watch:rojo": "chokidar \"src/**/*\" -c \"npm run build:rojo\""
+  },
+  "dependencies": {
+    "chokidar-cli": "^3.0.0"
+  }
+}
