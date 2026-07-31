@@ -22,6 +22,9 @@ const project = {
               AppRoot: {
                 $path: "src/features/app/ui/AppRoot.luau",
               },
+              "AppRoot.story": {
+                $path: "src/features/app/ui/AppRoot.story.luau",
+              },
             },
           },
         },
